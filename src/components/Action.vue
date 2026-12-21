@@ -82,10 +82,8 @@
   .slide {
     height: 100vh;
 
-    background: {
-      position: center;
-      size: cover;
-    }
+    background-position: center;
+    background-size: cover;
   }
 
   .column {
