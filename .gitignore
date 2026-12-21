@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.vercel/
+.env
+.env.*
+.directory
+.DS_Store
+npm-debug.log*
+
+# Build and lint tool config is not part of this project. See the vault rule on dev-tooling files.
+.vscode/
+postcss.config.*
+tailwind.config.*
+eslint.config.*
+.eslintrc.*

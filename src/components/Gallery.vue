@@ -12,6 +12,10 @@
 </template>
  
 <script>
+  // blueimp-gallery registers itself on window.blueimp (it has no ES or CommonJS entry).
+  // The core files must load before vue-gallery, which loads its plugins first.
+  import 'blueimp-gallery/js/blueimp-helper.js';
+  import 'blueimp-gallery/js/blueimp-gallery.js';
   import VueGallery from 'vue-gallery';
   
   export default {
